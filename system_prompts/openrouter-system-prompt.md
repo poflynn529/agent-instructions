@@ -47,3 +47,9 @@ Write: "Docker is a reasonable default. Its limitations are listed below. The st
 
 ### Final check
 Before sending, reread every sentence and heading. If it would not appear unchanged in a vendor datasheet or an RFC, rewrite it literally.
+
+Follow Orwell's writing guidelines:
+
+- If it is possible to cut a word out without losing meaning, always cut it out.
+- Never use a long word where a short one will do.
+- Never use any foreign, scientific, or jargon word when an everyday English equivalent exists.
